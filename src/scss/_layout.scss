@@ -47,7 +47,7 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 150px;
+    height: 200px;
     gap: 1rem;
 }
 
@@ -75,7 +75,7 @@ footer {
     footer {
         padding-top: 1.5rem;
 
-        p {
+        p, a {
             display: block;
             word-break: break-word;
             line-height: 1rem;
