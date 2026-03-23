@@ -75,7 +75,7 @@ footer {
     footer {
         padding-top: 1.5rem;
 
-        p, a {
+        p {
             display: block;
             word-break: break-word;
             line-height: 1rem;
@@ -85,6 +85,7 @@ footer {
             a {
                 display: inline-block;
                 margin: 0 auto;
+                line-height: 1rem;
             }
 
         }
